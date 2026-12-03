@@ -21,4 +21,4 @@
 
 ## Học tiếp
 
-- [GitHub Actions và Docker](/tracks/actions-docker): build image và đẩy lên GHCR bằng workflow.
+- [Docker: phát hành image](/tracks/docker-release): ghim digest, build nhiều nền tảng, đẩy image lên GHCR.
