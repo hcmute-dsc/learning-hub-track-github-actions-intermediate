@@ -1,0 +1,28 @@
+# Track (lộ trình). Đặc tả đầy đủ: CONTENT-SPECIFICATION §3.1
+# https://github.com/hcmute-dsc/learning-hub-docs/blob/main/docs/product/CONTENT-SPECIFICATION.md
+
+# Khóa của track trong database. KHÔNG BAO GIỜ đổi (đổi là mất tiến độ học).
+uid: 01a239bd-b63c-7c33-a4dc-713263466e76
+slug: github-actions-intermediate
+title: "GitHub Actions trung cấp"
+summary: "Đi tiếp sau track GitHub Actions cơ bản: chạy nhanh hơn bằng matrix, cache và artifact, dùng lại workflow, giữ workflow an toàn (permissions, ghim SHA, script injection), rồi dựng pipeline CI/CD hoàn chỉnh cho repo của mình. Cần học xong track GitHub Actions cơ bản trước."
+language: vi
+level: intermediate
+estimatedHours: 13
+tags: [github-actions, ci-cd, devops, security]
+outcomes:
+  - "Tăng tốc workflow bằng matrix, cache, artifact"
+  - "Tái sử dụng bằng reusable workflow hoặc composite action"
+  - "Viết workflow an toàn: permissions tối thiểu, ghim action bằng commit SHA và cập nhật bằng Dependabot, tránh script injection và pull_request_target"
+  - "Dựng pipeline CI/CD hoàn chỉnh cho repo của mình, nộp bằng pull request và sửa theo nhận xét của mentor"
+maintainers: [github:TienNHM]
+license: CC-BY-SA-4.0
+# Thứ tự trên trang danh sách track (nhỏ đứng trước). Ngay sau github-actions-basics (310).
+position: 315
+# Tách từ chương 5–8 của track github-actions-basics (learning-hub-content#57). uid giữ nguyên nên tiến độ đi theo bài.
+source: { repo: hcmute-dsc/learning-hub-track-github-actions-basics, commit: 1f976a1c97b3cb392016d053a38012c3283c2477 }
+modules:
+  - 01-matrix-cache
+  - 02-reuse
+  - 03-workflow-security
+  - 04-final-project
