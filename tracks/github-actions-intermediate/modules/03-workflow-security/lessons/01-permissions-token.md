@@ -15,7 +15,7 @@ terms: [GITHUB_TOKEN, least privilege, OIDC, gh]
 
 # GITHUB_TOKEN và permissions tối thiểu
 
-> **Chương trung cấp.** Hãy học chương này trước khi làm dự án cuối: dự án cuối được chấm theo danh sách tự kiểm tra của chương này.
+> [Dự án cuối](../../04-final-project/lessons/01-project-guide.md) (chương 4) được chấm theo danh sách tự kiểm tra của chương này.
 
 Workflow của bạn chạy code với quyền ghi lên repo, lên GitHub Pages, lên PR. Kẻ xấu chiếm được workflow là chiếm được những quyền đó. Chương này gom các quy tắc an toàn bạn đã dùng rải rác từ [chương 2 của track cơ bản](/lessons/5ee46da1-4499-479e-876d-990f06cdeba9), giải thích **vì sao**, và thêm những lỗ hổng hay gặp nhất.
 
